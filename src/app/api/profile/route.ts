@@ -5,7 +5,11 @@ import type { UserProfile } from "@/lib/types";
 export const runtime = "nodejs";
 
 export async function GET() {
-  return NextResponse.json({ profile: getProfile() });
+  const profile = getProfile();
+  // Only surface a profile that the user explicitly confirmed.
+  // An unconfirmed or null profile is returned as null so the UI starts blank.
+  if (!profile || !profile.confirmed) return NextResponse.json({ profile: null });
+  return NextResponse.json({ profile });
 }
 
 export async function POST(req: NextRequest) {

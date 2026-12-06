@@ -42,9 +42,15 @@ export default function BackgroundPage() {
 
   useEffect(() => {
     fetch("/api/profile").then(r => r.json()).then(d => {
-      if (d.profile) {
+      // Only restore a profile the user explicitly confirmed.
+      // Never pre-fill on a fresh visit — always start blank.
+      if (d.profile && d.profile.confirmed) {
         setProfile(d.profile);
-        setChips({ skills: d.profile.skills || [], interests: d.profile.interests || [], past_roles: d.profile.past_roles || [] });
+        setChips({
+          skills: d.profile.skills || [],
+          interests: d.profile.interests || [],
+          past_roles: d.profile.past_roles || [],
+        });
       }
     }).finally(() => setLoaded(true));
   }, []);
@@ -91,6 +97,15 @@ export default function BackgroundPage() {
     await extractFromSource(fd);
   }
 
+  function onStartFresh() {
+    setProfile({ ...EMPTY, answers: QUESTIONS.map(q => ({ question: q, answer: "" })) });
+    setChips({ skills: [], interests: [], past_roles: [] });
+    setNewChip({ skills: "", interests: "", past_roles: "" });
+    setPasted("");
+    setError("");
+    setSuccess("");
+  }
+
   async function onConfirm() {
     if (!profile.name) { setError("Add your name before confirming."); return; }
     if (!chips.skills.length) { setError("Add at least one skill before confirming."); return; }
@@ -129,6 +144,15 @@ export default function BackgroundPage() {
       <div className="mb-8">
         <div className="flex items-center gap-2 mb-2">
           <span className="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full tracking-wide uppercase">Step 01</span>
+          {profile.confirmed && (
+            <button onClick={onStartFresh}
+              className="text-xs text-slate-400 hover:text-rose-500 transition-colors flex items-center gap-1 ml-2">
+              <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+              </svg>
+              Start fresh
+            </button>
+          )}
         </div>
         <h1 className="text-3xl font-bold text-slate-900 tracking-tight">Add your background</h1>
         <p className="mt-2 text-slate-500 text-base">
