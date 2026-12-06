@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: proofr
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run embed && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TEST_RECIPIENT
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: OLLAMA_URL
+        sync: false
+      - key: OLLAMA_MODEL
+        sync: false
+      - key: SMTP_PROBE
+        value: "false"

@@ -1,0 +1,16 @@
+Asha Rao
+B.Tech, Computer Science, IIT Madras (2024-2028)
+
+Skills: TypeScript, React, Node.js, Express, PostgreSQL, Docker, Git, REST APIs, GraphQL
+
+Experience:
+- Intern at Razorpay (Summer 2026): built internal dashboards in React and Node.js.
+- Freelance developer: shipped three Next.js apps for small businesses.
+
+Interests: DevTools, fintech, AI, open source, developer experience.
+
+Looking for: a founding full-stack internship at an early-stage Indian startup building developer tools, where I can own features end to end.
+
+Why startup: I want responsibility and speed, not a cog role.
+Proud of: an open-source CLI that 400 developers use.
+Best team: small, technical, direct feedback.

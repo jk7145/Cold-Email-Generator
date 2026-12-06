@@ -1,0 +1,3444 @@
+{
+  "ran_at": "2026-12-06T13:39:27.854Z",
+  "probe": false,
+  "per_record": [
+    {
+      "id": "postman",
+      "company": "Postman",
+      "domain": "postman.com",
+      "candidates": [
+        "abhinav@postman.com",
+        "abhinav.asthana@postman.com",
+        "abhinava@postman.com",
+        "aasthana@postman.com",
+        "abhinav_asthana@postman.com",
+        "aa@postman.com"
+      ],
+      "tried": [
+        {
+          "email": "abhinav@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinav.asthana@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinava@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aasthana@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinav_asthana@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aa@postman.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "abhinav@postman.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zoho",
+      "company": "Zoho",
+      "domain": "zoho.com",
+      "candidates": [
+        "sridhar@zoho.com",
+        "sridhar.vembu@zoho.com",
+        "sridharv@zoho.com",
+        "svembu@zoho.com",
+        "sridhar_vembu@zoho.com",
+        "sv@zoho.com"
+      ],
+      "tried": [
+        {
+          "email": "sridhar@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sridhar.vembu@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sridharv@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "svembu@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sridhar_vembu@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sv@zoho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sridhar@zoho.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "freshworks",
+      "company": "Freshworks",
+      "domain": "freshworks.com",
+      "candidates": [
+        "girish@freshworks.com",
+        "girish.mathrubootham@freshworks.com",
+        "girishm@freshworks.com",
+        "gmathrubootham@freshworks.com",
+        "girish_mathrubootham@freshworks.com",
+        "gm@freshworks.com"
+      ],
+      "tried": [
+        {
+          "email": "girish@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "girish.mathrubootham@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "girishm@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gmathrubootham@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "girish_mathrubootham@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gm@freshworks.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "girish@freshworks.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "browserstack",
+      "company": "BrowserStack",
+      "domain": "browserstack.com",
+      "candidates": [
+        "ritesh@browserstack.com",
+        "ritesh.arora@browserstack.com",
+        "ritesha@browserstack.com",
+        "rarora@browserstack.com",
+        "ritesh_arora@browserstack.com",
+        "ra@browserstack.com"
+      ],
+      "tried": [
+        {
+          "email": "ritesh@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ritesh.arora@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ritesha@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rarora@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ritesh_arora@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ra@browserstack.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ritesh@browserstack.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "chargebee",
+      "company": "Chargebee",
+      "domain": "chargebee.com",
+      "candidates": [
+        "krish@chargebee.com",
+        "krish.subramanian@chargebee.com",
+        "krishs@chargebee.com",
+        "ksubramanian@chargebee.com",
+        "krish_subramanian@chargebee.com",
+        "ks@chargebee.com"
+      ],
+      "tried": [
+        {
+          "email": "krish@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krish.subramanian@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krishs@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ksubramanian@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krish_subramanian@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ks@chargebee.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "krish@chargebee.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "hasura",
+      "company": "Hasura",
+      "domain": "hasura.io",
+      "candidates": [
+        "tanmai@hasura.io",
+        "tanmai.gopal@hasura.io",
+        "tanmaig@hasura.io",
+        "tgopal@hasura.io",
+        "tanmai_gopal@hasura.io",
+        "tg@hasura.io"
+      ],
+      "tried": [
+        {
+          "email": "tanmai@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tanmai.gopal@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tanmaig@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tgopal@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tanmai_gopal@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tg@hasura.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "tanmai@hasura.io",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "wingify",
+      "company": "Wingify",
+      "domain": "wingify.com",
+      "candidates": [
+        "paras@wingify.com",
+        "paras.chopra@wingify.com",
+        "parasc@wingify.com",
+        "pchopra@wingify.com",
+        "paras_chopra@wingify.com",
+        "pc@wingify.com"
+      ],
+      "tried": [
+        {
+          "email": "paras@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "paras.chopra@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "parasc@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "pchopra@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "paras_chopra@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "pc@wingify.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "paras@wingify.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "whatfix",
+      "company": "Whatfix",
+      "domain": "whatfix.com",
+      "candidates": [
+        "khadim@whatfix.com",
+        "khadim.batti@whatfix.com",
+        "khadimb@whatfix.com",
+        "kbatti@whatfix.com",
+        "khadim_batti@whatfix.com",
+        "kb@whatfix.com"
+      ],
+      "tried": [
+        {
+          "email": "khadim@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "khadim.batti@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "khadimb@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kbatti@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "khadim_batti@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kb@whatfix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "khadim@whatfix.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "devrev",
+      "company": "DevRev",
+      "domain": "devrev.ai",
+      "candidates": [
+        "dheeraj@devrev.ai",
+        "dheeraj.pandey@devrev.ai",
+        "dheerajp@devrev.ai",
+        "dpandey@devrev.ai",
+        "dheeraj_pandey@devrev.ai",
+        "dp@devrev.ai"
+      ],
+      "tried": [
+        {
+          "email": "dheeraj@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dheeraj.pandey@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dheerajp@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dpandey@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dheeraj_pandey@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dp@devrev.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "dheeraj@devrev.ai",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "appsmith",
+      "company": "Appsmith",
+      "domain": "appsmith.com",
+      "candidates": [
+        "abhishek@appsmith.com",
+        "abhishek.nayak@appsmith.com",
+        "abhishekn@appsmith.com",
+        "anayak@appsmith.com",
+        "abhishek_nayak@appsmith.com",
+        "an@appsmith.com"
+      ],
+      "tried": [
+        {
+          "email": "abhishek@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhishek.nayak@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhishekn@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anayak@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhishek_nayak@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "an@appsmith.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "abhishek@appsmith.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "signoz",
+      "company": "SigNoz",
+      "domain": "signoz.io",
+      "candidates": [
+        "ankit@signoz.io",
+        "ankit.nayan@signoz.io",
+        "ankitn@signoz.io",
+        "anayan@signoz.io",
+        "ankit_nayan@signoz.io",
+        "an@signoz.io"
+      ],
+      "tried": [
+        {
+          "email": "ankit@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankit.nayan@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankitn@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anayan@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankit_nayan@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "an@signoz.io",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ankit@signoz.io",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "chatwoot",
+      "company": "Chatwoot",
+      "domain": "chatwoot.com",
+      "candidates": [
+        "sojan@chatwoot.com",
+        "sojan.jose@chatwoot.com",
+        "sojanj@chatwoot.com",
+        "sjose@chatwoot.com",
+        "sojan_jose@chatwoot.com",
+        "sj@chatwoot.com"
+      ],
+      "tried": [
+        {
+          "email": "sojan@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sojan.jose@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sojanj@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sjose@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sojan_jose@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sj@chatwoot.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sojan@chatwoot.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "kissflow",
+      "company": "Kissflow",
+      "domain": "kissflow.com",
+      "candidates": [
+        "suresh@kissflow.com",
+        "suresh.sambandam@kissflow.com",
+        "sureshs@kissflow.com",
+        "ssambandam@kissflow.com",
+        "suresh_sambandam@kissflow.com",
+        "ss@kissflow.com"
+      ],
+      "tried": [
+        {
+          "email": "suresh@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "suresh.sambandam@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sureshs@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ssambandam@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "suresh_sambandam@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ss@kissflow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "suresh@kissflow.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "clevertap",
+      "company": "CleverTap",
+      "domain": "clevertap.com",
+      "candidates": [
+        "anand@clevertap.com",
+        "anand.jain@clevertap.com",
+        "anandj@clevertap.com",
+        "ajain@clevertap.com",
+        "anand_jain@clevertap.com",
+        "aj@clevertap.com"
+      ],
+      "tried": [
+        {
+          "email": "anand@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anand.jain@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anandj@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ajain@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anand_jain@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aj@clevertap.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "anand@clevertap.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "razorpay",
+      "company": "Razorpay",
+      "domain": "razorpay.com",
+      "candidates": [
+        "harshil@razorpay.com",
+        "harshil.mathur@razorpay.com",
+        "harshilm@razorpay.com",
+        "hmathur@razorpay.com",
+        "harshil_mathur@razorpay.com",
+        "hm@razorpay.com"
+      ],
+      "tried": [
+        {
+          "email": "harshil@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "harshil.mathur@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "harshilm@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "hmathur@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "harshil_mathur@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "hm@razorpay.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "harshil@razorpay.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "cred",
+      "company": "CRED",
+      "domain": "cred.club",
+      "candidates": [
+        "kunal@cred.club",
+        "kunal.shah@cred.club",
+        "kunals@cred.club",
+        "kshah@cred.club",
+        "kunal_shah@cred.club",
+        "ks@cred.club"
+      ],
+      "tried": [
+        {
+          "email": "kunal@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kunal.shah@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kunals@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kshah@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kunal_shah@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ks@cred.club",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "kunal@cred.club",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "groww",
+      "company": "Groww",
+      "domain": "groww.in",
+      "candidates": [
+        "lalit@groww.in",
+        "lalit.keshre@groww.in",
+        "lalitk@groww.in",
+        "lkeshre@groww.in",
+        "lalit_keshre@groww.in",
+        "lk@groww.in"
+      ],
+      "tried": [
+        {
+          "email": "lalit@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "lalit.keshre@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "lalitk@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "lkeshre@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "lalit_keshre@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "lk@groww.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "lalit@groww.in",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zerodha",
+      "company": "Zerodha",
+      "domain": "zerodha.com",
+      "candidates": [
+        "nithin@zerodha.com",
+        "nithin.kamath@zerodha.com",
+        "nithink@zerodha.com",
+        "nkamath@zerodha.com",
+        "nithin_kamath@zerodha.com",
+        "nk@zerodha.com"
+      ],
+      "tried": [
+        {
+          "email": "nithin@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nithin.kamath@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nithink@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nkamath@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nithin_kamath@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nk@zerodha.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "nithin@zerodha.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "phonepe",
+      "company": "PhonePe",
+      "domain": "phonepe.com",
+      "candidates": [
+        "sameer@phonepe.com",
+        "sameer.nigam@phonepe.com",
+        "sameern@phonepe.com",
+        "snigam@phonepe.com",
+        "sameer_nigam@phonepe.com",
+        "sn@phonepe.com"
+      ],
+      "tried": [
+        {
+          "email": "sameer@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sameer.nigam@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sameern@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "snigam@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sameer_nigam@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sn@phonepe.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sameer@phonepe.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "jupiter",
+      "company": "Jupiter",
+      "domain": "jupiter.money",
+      "candidates": [
+        "jitendra@jupiter.money",
+        "jitendra.gupta@jupiter.money",
+        "jitendrag@jupiter.money",
+        "jgupta@jupiter.money",
+        "jitendra_gupta@jupiter.money",
+        "jg@jupiter.money"
+      ],
+      "tried": [
+        {
+          "email": "jitendra@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jitendra.gupta@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jitendrag@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jgupta@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jitendra_gupta@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jg@jupiter.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "jitendra@jupiter.money",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "fimoney",
+      "company": "Fi Money",
+      "domain": "fi.money",
+      "candidates": [
+        "sujith@fi.money",
+        "sujith.narayanan@fi.money",
+        "sujithn@fi.money",
+        "snarayanan@fi.money",
+        "sujith_narayanan@fi.money",
+        "sn@fi.money"
+      ],
+      "tried": [
+        {
+          "email": "sujith@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sujith.narayanan@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sujithn@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "snarayanan@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sujith_narayanan@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sn@fi.money",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sujith@fi.money",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "khatabook",
+      "company": "Khatabook",
+      "domain": "khatabook.com",
+      "candidates": [
+        "ravish@khatabook.com",
+        "ravish.naresh@khatabook.com",
+        "ravishn@khatabook.com",
+        "rnaresh@khatabook.com",
+        "ravish_naresh@khatabook.com",
+        "rn@khatabook.com"
+      ],
+      "tried": [
+        {
+          "email": "ravish@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ravish.naresh@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ravishn@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rnaresh@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ravish_naresh@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rn@khatabook.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ravish@khatabook.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "slice",
+      "company": "slice",
+      "domain": "sliceit.com",
+      "candidates": [
+        "rajan@sliceit.com",
+        "rajan.bajaj@sliceit.com",
+        "rajanb@sliceit.com",
+        "rbajaj@sliceit.com",
+        "rajan_bajaj@sliceit.com",
+        "rb@sliceit.com"
+      ],
+      "tried": [
+        {
+          "email": "rajan@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajan.bajaj@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajanb@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rbajaj@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajan_bajaj@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rb@sliceit.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "rajan@sliceit.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zepto",
+      "company": "Zepto",
+      "domain": "zeptonow.com",
+      "candidates": [
+        "aadit@zeptonow.com",
+        "aadit.palicha@zeptonow.com",
+        "aaditp@zeptonow.com",
+        "apalicha@zeptonow.com",
+        "aadit_palicha@zeptonow.com",
+        "ap@zeptonow.com"
+      ],
+      "tried": [
+        {
+          "email": "aadit@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aadit.palicha@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aaditp@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "apalicha@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aadit_palicha@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ap@zeptonow.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "aadit@zeptonow.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "meesho",
+      "company": "Meesho",
+      "domain": "meesho.com",
+      "candidates": [
+        "vidit@meesho.com",
+        "vidit.aatrey@meesho.com",
+        "vidita@meesho.com",
+        "vaatrey@meesho.com",
+        "vidit_aatrey@meesho.com",
+        "va@meesho.com"
+      ],
+      "tried": [
+        {
+          "email": "vidit@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vidit.aatrey@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vidita@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vaatrey@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vidit_aatrey@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "va@meesho.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "vidit@meesho.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "sharechat",
+      "company": "ShareChat",
+      "domain": "sharechat.com",
+      "candidates": [
+        "ankush@sharechat.com",
+        "ankush.sachdeva@sharechat.com",
+        "ankushs@sharechat.com",
+        "asachdeva@sharechat.com",
+        "ankush_sachdeva@sharechat.com",
+        "as@sharechat.com"
+      ],
+      "tried": [
+        {
+          "email": "ankush@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankush.sachdeva@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankushs@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asachdeva@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankush_sachdeva@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "as@sharechat.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ankush@sharechat.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "urbancompany",
+      "company": "Urban Company",
+      "domain": "urbancompany.com",
+      "candidates": [
+        "abhiraj@urbancompany.com",
+        "abhiraj.bhal@urbancompany.com",
+        "abhirajb@urbancompany.com",
+        "abhal@urbancompany.com",
+        "abhiraj_bhal@urbancompany.com",
+        "ab@urbancompany.com"
+      ],
+      "tried": [
+        {
+          "email": "abhiraj@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhiraj.bhal@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhirajb@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhal@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhiraj_bhal@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ab@urbancompany.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "abhiraj@urbancompany.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "boat",
+      "company": "boAt",
+      "domain": "boat-lifestyle.com",
+      "candidates": [
+        "aman@boat-lifestyle.com",
+        "aman.gupta@boat-lifestyle.com",
+        "amang@boat-lifestyle.com",
+        "agupta@boat-lifestyle.com",
+        "aman_gupta@boat-lifestyle.com",
+        "ag@boat-lifestyle.com"
+      ],
+      "tried": [
+        {
+          "email": "aman@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aman.gupta@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amang@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "agupta@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aman_gupta@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ag@boat-lifestyle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "aman@boat-lifestyle.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "mamaearth",
+      "company": "Mamaearth (Honasa Consumer)",
+      "domain": "mamaearth.in",
+      "candidates": [
+        "varun@mamaearth.in",
+        "varun.alagh@mamaearth.in",
+        "varuna@mamaearth.in",
+        "valagh@mamaearth.in",
+        "varun_alagh@mamaearth.in",
+        "va@mamaearth.in"
+      ],
+      "tried": [
+        {
+          "email": "varun@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "varun.alagh@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "varuna@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "valagh@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "varun_alagh@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "va@mamaearth.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "varun@mamaearth.in",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "lenskart",
+      "company": "Lenskart",
+      "domain": "lenskart.com",
+      "candidates": [
+        "peyush@lenskart.com",
+        "peyush.bansal@lenskart.com",
+        "peyushb@lenskart.com",
+        "pbansal@lenskart.com",
+        "peyush_bansal@lenskart.com",
+        "pb@lenskart.com"
+      ],
+      "tried": [
+        {
+          "email": "peyush@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "peyush.bansal@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "peyushb@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "pbansal@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "peyush_bansal@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "pb@lenskart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "peyush@lenskart.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "nykaa",
+      "company": "Nykaa",
+      "domain": "nykaa.com",
+      "candidates": [
+        "falguni@nykaa.com",
+        "falguni.nayar@nykaa.com",
+        "falgunin@nykaa.com",
+        "fnayar@nykaa.com",
+        "falguni_nayar@nykaa.com",
+        "fn@nykaa.com"
+      ],
+      "tried": [
+        {
+          "email": "falguni@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "falguni.nayar@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "falgunin@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "fnayar@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "falguni_nayar@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "fn@nykaa.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "falguni@nykaa.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "firstcry",
+      "company": "FirstCry",
+      "domain": "firstcry.com",
+      "candidates": [
+        "supam@firstcry.com",
+        "supam.maheshwari@firstcry.com",
+        "supamm@firstcry.com",
+        "smaheshwari@firstcry.com",
+        "supam_maheshwari@firstcry.com",
+        "sm@firstcry.com"
+      ],
+      "tried": [
+        {
+          "email": "supam@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "supam.maheshwari@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "supamm@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "smaheshwari@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "supam_maheshwari@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sm@firstcry.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "supam@firstcry.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "wakefit",
+      "company": "Wakefit",
+      "domain": "wakefit.co",
+      "candidates": [
+        "ankit@wakefit.co",
+        "ankit.garg@wakefit.co",
+        "ankitg@wakefit.co",
+        "agarg@wakefit.co",
+        "ankit_garg@wakefit.co",
+        "ag@wakefit.co"
+      ],
+      "tried": [
+        {
+          "email": "ankit@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankit.garg@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankitg@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "agarg@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ankit_garg@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ag@wakefit.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ankit@wakefit.co",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "swiggy",
+      "company": "Swiggy",
+      "domain": "swiggy.com",
+      "candidates": [
+        "sriharsha@swiggy.com",
+        "sriharsha.majety@swiggy.com",
+        "sriharsham@swiggy.com",
+        "smajety@swiggy.com",
+        "sriharsha_majety@swiggy.com",
+        "sm@swiggy.com"
+      ],
+      "tried": [
+        {
+          "email": "sriharsha@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sriharsha.majety@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sriharsham@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "smajety@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sriharsha_majety@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sm@swiggy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sriharsha@swiggy.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zomato",
+      "company": "Zomato",
+      "domain": "zomato.com",
+      "candidates": [
+        "deepinder@zomato.com",
+        "deepinder.goyal@zomato.com",
+        "deepinderg@zomato.com",
+        "dgoyal@zomato.com",
+        "deepinder_goyal@zomato.com",
+        "dg@zomato.com"
+      ],
+      "tried": [
+        {
+          "email": "deepinder@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepinder.goyal@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepinderg@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dgoyal@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepinder_goyal@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dg@zomato.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "deepinder@zomato.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "rebelfoods",
+      "company": "Rebel Foods",
+      "domain": "rebelfoods.com",
+      "candidates": [
+        "jaydeep@rebelfoods.com",
+        "jaydeep.barman@rebelfoods.com",
+        "jaydeepb@rebelfoods.com",
+        "jbarman@rebelfoods.com",
+        "jaydeep_barman@rebelfoods.com",
+        "jb@rebelfoods.com"
+      ],
+      "tried": [
+        {
+          "email": "jaydeep@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaydeep.barman@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaydeepb@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jbarman@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaydeep_barman@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jb@rebelfoods.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "jaydeep@rebelfoods.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "cultfit",
+      "company": "Cult.fit",
+      "domain": "cult.fit",
+      "candidates": [
+        "mukesh@cult.fit",
+        "mukesh.bansal@cult.fit",
+        "mukeshb@cult.fit",
+        "mbansal@cult.fit",
+        "mukesh_bansal@cult.fit",
+        "mb@cult.fit"
+      ],
+      "tried": [
+        {
+          "email": "mukesh@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mukesh.bansal@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mukeshb@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mbansal@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mukesh_bansal@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mb@cult.fit",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "mukesh@cult.fit",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "practo",
+      "company": "Practo",
+      "domain": "practo.com",
+      "candidates": [
+        "shashank@practo.com",
+        "shashank.nd@practo.com",
+        "shashankn@practo.com",
+        "snd@practo.com",
+        "shashank_nd@practo.com",
+        "sn@practo.com"
+      ],
+      "tried": [
+        {
+          "email": "shashank@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "shashank.nd@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "shashankn@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "snd@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "shashank_nd@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sn@practo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "shashank@practo.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "pharmeasy",
+      "company": "PharmEasy",
+      "domain": "pharmeasy.in",
+      "candidates": [
+        "dharmil@pharmeasy.in",
+        "dharmil.sheth@pharmeasy.in",
+        "dharmils@pharmeasy.in",
+        "dsheth@pharmeasy.in",
+        "dharmil_sheth@pharmeasy.in",
+        "ds@pharmeasy.in"
+      ],
+      "tried": [
+        {
+          "email": "dharmil@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dharmil.sheth@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dharmils@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dsheth@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dharmil_sheth@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ds@pharmeasy.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "dharmil@pharmeasy.in",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "onemg",
+      "company": "Tata 1mg",
+      "domain": "1mg.com",
+      "candidates": [
+        "prashant@1mg.com",
+        "prashant.tandon@1mg.com",
+        "prashantt@1mg.com",
+        "ptandon@1mg.com",
+        "prashant_tandon@1mg.com",
+        "pt@1mg.com"
+      ],
+      "tried": [
+        {
+          "email": "prashant@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "prashant.tandon@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "prashantt@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ptandon@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "prashant_tandon@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "pt@1mg.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "prashant@1mg.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "byjus",
+      "company": "BYJU'S",
+      "domain": "byjus.com",
+      "candidates": [
+        "byju@byjus.com",
+        "byju.raveendran@byjus.com",
+        "byjur@byjus.com",
+        "braveendran@byjus.com",
+        "byju_raveendran@byjus.com",
+        "br@byjus.com"
+      ],
+      "tried": [
+        {
+          "email": "byju@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "byju.raveendran@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "byjur@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "braveendran@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "byju_raveendran@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "br@byjus.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "byju@byjus.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "unacademy",
+      "company": "Unacademy",
+      "domain": "unacademy.com",
+      "candidates": [
+        "gaurav@unacademy.com",
+        "gaurav.munjal@unacademy.com",
+        "gauravm@unacademy.com",
+        "gmunjal@unacademy.com",
+        "gaurav_munjal@unacademy.com",
+        "gm@unacademy.com"
+      ],
+      "tried": [
+        {
+          "email": "gaurav@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gaurav.munjal@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gauravm@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gmunjal@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gaurav_munjal@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "gm@unacademy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "gaurav@unacademy.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "upgrad",
+      "company": "upGrad",
+      "domain": "upgrad.com",
+      "candidates": [
+        "ronnie@upgrad.com",
+        "ronnie.screwvala@upgrad.com",
+        "ronnies@upgrad.com",
+        "rscrewvala@upgrad.com",
+        "ronnie_screwvala@upgrad.com",
+        "rs@upgrad.com"
+      ],
+      "tried": [
+        {
+          "email": "ronnie@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ronnie.screwvala@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ronnies@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rscrewvala@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ronnie_screwvala@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rs@upgrad.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ronnie@upgrad.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "pw",
+      "company": "PhysicsWallah",
+      "domain": "pw.live",
+      "candidates": [
+        "alakh@pw.live",
+        "alakh.pandey@pw.live",
+        "alakhp@pw.live",
+        "apandey@pw.live",
+        "alakh_pandey@pw.live",
+        "ap@pw.live"
+      ],
+      "tried": [
+        {
+          "email": "alakh@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "alakh.pandey@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "alakhp@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "apandey@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "alakh_pandey@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ap@pw.live",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "alakh@pw.live",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "scaler",
+      "company": "Scaler (InterviewBit)",
+      "domain": "scaler.com",
+      "candidates": [
+        "anshuman@scaler.com",
+        "anshuman.singh@scaler.com",
+        "anshumans@scaler.com",
+        "asingh@scaler.com",
+        "anshuman_singh@scaler.com",
+        "as@scaler.com"
+      ],
+      "tried": [
+        {
+          "email": "anshuman@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anshuman.singh@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anshumans@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asingh@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anshuman_singh@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "as@scaler.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "anshuman@scaler.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "sarvam",
+      "company": "Sarvam AI",
+      "domain": "sarvam.ai",
+      "candidates": [
+        "vivek@sarvam.ai",
+        "vivek.raghavan@sarvam.ai",
+        "vivekr@sarvam.ai",
+        "vraghavan@sarvam.ai",
+        "vivek_raghavan@sarvam.ai",
+        "vr@sarvam.ai"
+      ],
+      "tried": [
+        {
+          "email": "vivek@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivek.raghavan@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivekr@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vraghavan@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivek_raghavan@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vr@sarvam.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "vivek@sarvam.ai",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "yellowai",
+      "company": "Yellow.ai",
+      "domain": "yellow.ai",
+      "candidates": [
+        "raghu@yellow.ai",
+        "raghu.ravinutala@yellow.ai",
+        "raghur@yellow.ai",
+        "rravinutala@yellow.ai",
+        "raghu_ravinutala@yellow.ai",
+        "rr@yellow.ai"
+      ],
+      "tried": [
+        {
+          "email": "raghu@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "raghu.ravinutala@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "raghur@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rravinutala@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "raghu_ravinutala@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rr@yellow.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "raghu@yellow.ai",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "haptik",
+      "company": "Haptik",
+      "domain": "haptik.ai",
+      "candidates": [
+        "aakrit@haptik.ai",
+        "aakrit.vaish@haptik.ai",
+        "aakritv@haptik.ai",
+        "avaish@haptik.ai",
+        "aakrit_vaish@haptik.ai",
+        "av@haptik.ai"
+      ],
+      "tried": [
+        {
+          "email": "aakrit@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aakrit.vaish@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aakritv@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "avaish@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aakrit_vaish@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "av@haptik.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "aakrit@haptik.ai",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "observeai",
+      "company": "Observe.AI",
+      "domain": "observe.ai",
+      "candidates": [
+        "swapnil@observe.ai",
+        "swapnil.jain@observe.ai",
+        "swapnilj@observe.ai",
+        "sjain@observe.ai",
+        "swapnil_jain@observe.ai",
+        "sj@observe.ai"
+      ],
+      "tried": [
+        {
+          "email": "swapnil@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "swapnil.jain@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "swapnilj@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sjain@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "swapnil_jain@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sj@observe.ai",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "swapnil@observe.ai",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "delhivery",
+      "company": "Delhivery",
+      "domain": "delhivery.com",
+      "candidates": [
+        "sahil@delhivery.com",
+        "sahil.barua@delhivery.com",
+        "sahilb@delhivery.com",
+        "sbarua@delhivery.com",
+        "sahil_barua@delhivery.com",
+        "sb@delhivery.com"
+      ],
+      "tried": [
+        {
+          "email": "sahil@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sahil.barua@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sahilb@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sbarua@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sahil_barua@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sb@delhivery.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sahil@delhivery.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "blackbuck",
+      "company": "BlackBuck",
+      "domain": "blackbuck.com",
+      "candidates": [
+        "rajesh@blackbuck.com",
+        "rajesh.yabaji@blackbuck.com",
+        "rajeshy@blackbuck.com",
+        "ryabaji@blackbuck.com",
+        "rajesh_yabaji@blackbuck.com",
+        "ry@blackbuck.com"
+      ],
+      "tried": [
+        {
+          "email": "rajesh@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajesh.yabaji@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajeshy@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ryabaji@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rajesh_yabaji@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ry@blackbuck.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "rajesh@blackbuck.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zetwerk",
+      "company": "Zetwerk",
+      "domain": "zetwerk.com",
+      "candidates": [
+        "amrit@zetwerk.com",
+        "amrit.acharya@zetwerk.com",
+        "amrita@zetwerk.com",
+        "aacharya@zetwerk.com",
+        "amrit_acharya@zetwerk.com",
+        "aa@zetwerk.com"
+      ],
+      "tried": [
+        {
+          "email": "amrit@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amrit.acharya@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amrita@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aacharya@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amrit_acharya@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "aa@zetwerk.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "amrit@zetwerk.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "moglix",
+      "company": "Moglix",
+      "domain": "moglix.com",
+      "candidates": [
+        "rahul@moglix.com",
+        "rahul.garg@moglix.com",
+        "rahulg@moglix.com",
+        "rgarg@moglix.com",
+        "rahul_garg@moglix.com",
+        "rg@moglix.com"
+      ],
+      "tried": [
+        {
+          "email": "rahul@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rahul.garg@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rahulg@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rgarg@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rahul_garg@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "rg@moglix.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "rahul@moglix.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "udaan",
+      "company": "Udaan",
+      "domain": "udaan.com",
+      "candidates": [
+        "amod@udaan.com",
+        "amod.malviya@udaan.com",
+        "amodm@udaan.com",
+        "amalviya@udaan.com",
+        "amod_malviya@udaan.com",
+        "am@udaan.com"
+      ],
+      "tried": [
+        {
+          "email": "amod@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amod.malviya@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amodm@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amalviya@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amod_malviya@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "am@udaan.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "amod@udaan.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "ofbusiness",
+      "company": "OfBusiness",
+      "domain": "ofbusiness.com",
+      "candidates": [
+        "asish@ofbusiness.com",
+        "asish.mohapatra@ofbusiness.com",
+        "asishm@ofbusiness.com",
+        "amohapatra@ofbusiness.com",
+        "asish_mohapatra@ofbusiness.com",
+        "am@ofbusiness.com"
+      ],
+      "tried": [
+        {
+          "email": "asish@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asish.mohapatra@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asishm@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "amohapatra@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asish_mohapatra@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "am@ofbusiness.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "asish@ofbusiness.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "rivigo",
+      "company": "Rivigo",
+      "domain": "rivigo.com",
+      "candidates": [
+        "deepak@rivigo.com",
+        "deepak.garg@rivigo.com",
+        "deepakg@rivigo.com",
+        "dgarg@rivigo.com",
+        "deepak_garg@rivigo.com",
+        "dg@rivigo.com"
+      ],
+      "tried": [
+        {
+          "email": "deepak@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepak.garg@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepakg@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dgarg@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "deepak_garg@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "dg@rivigo.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "deepak@rivigo.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "dehaat",
+      "company": "DeHaat",
+      "domain": "dehaat.in",
+      "candidates": [
+        "shashank@dehaat.in",
+        "shashank.kumar@dehaat.in",
+        "shashankk@dehaat.in",
+        "skumar@dehaat.in",
+        "shashank_kumar@dehaat.in",
+        "sk@dehaat.in"
+      ],
+      "tried": [
+        {
+          "email": "shashank@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        },
+        {
+          "email": "shashank.kumar@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        },
+        {
+          "email": "shashankk@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        },
+        {
+          "email": "skumar@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        },
+        {
+          "email": "shashank_kumar@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        },
+        {
+          "email": "sk@dehaat.in",
+          "status": "invalid",
+          "reason": "no MX record"
+        }
+      ],
+      "chosen": "shashank@dehaat.in",
+      "status": "invalid"
+    },
+    {
+      "id": "ola",
+      "company": "Ola (ANI Technologies)",
+      "domain": "olacabs.com",
+      "candidates": [
+        "bhavish@olacabs.com",
+        "bhavish.aggarwal@olacabs.com",
+        "bhavisha@olacabs.com",
+        "baggarwal@olacabs.com",
+        "bhavish_aggarwal@olacabs.com",
+        "ba@olacabs.com"
+      ],
+      "tried": [
+        {
+          "email": "bhavish@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "bhavish.aggarwal@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "bhavisha@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "baggarwal@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "bhavish_aggarwal@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ba@olacabs.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "bhavish@olacabs.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "ather",
+      "company": "Ather Energy",
+      "domain": "atherenergy.com",
+      "candidates": [
+        "tarun@atherenergy.com",
+        "tarun.mehta@atherenergy.com",
+        "tarunm@atherenergy.com",
+        "tmehta@atherenergy.com",
+        "tarun_mehta@atherenergy.com",
+        "tm@atherenergy.com"
+      ],
+      "tried": [
+        {
+          "email": "tarun@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tarun.mehta@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tarunm@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tmehta@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tarun_mehta@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "tm@atherenergy.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "tarun@atherenergy.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "blusmart",
+      "company": "BluSmart",
+      "domain": "blu-smart.com",
+      "candidates": [
+        "anmol@blu-smart.com",
+        "anmol.jaggi@blu-smart.com",
+        "anmolj@blu-smart.com",
+        "ajaggi@blu-smart.com",
+        "anmol_jaggi@blu-smart.com",
+        "asj@blu-smart.com"
+      ],
+      "tried": [
+        {
+          "email": "anmol@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anmol.jaggi@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anmolj@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ajaggi@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "anmol_jaggi@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asj@blu-smart.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "anmol@blu-smart.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "spinny",
+      "company": "Spinny",
+      "domain": "spinny.com",
+      "candidates": [
+        "niraj@spinny.com",
+        "niraj.singh@spinny.com",
+        "nirajs@spinny.com",
+        "nsingh@spinny.com",
+        "niraj_singh@spinny.com",
+        "ns@spinny.com"
+      ],
+      "tried": [
+        {
+          "email": "niraj@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "niraj.singh@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nirajs@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nsingh@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "niraj_singh@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ns@spinny.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "niraj@spinny.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "cars24",
+      "company": "Cars24",
+      "domain": "cars24.com",
+      "candidates": [
+        "vikram@cars24.com",
+        "vikram.chopra@cars24.com",
+        "vikramc@cars24.com",
+        "vchopra@cars24.com",
+        "vikram_chopra@cars24.com",
+        "vc@cars24.com"
+      ],
+      "tried": [
+        {
+          "email": "vikram@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vikram.chopra@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vikramc@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vchopra@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vikram_chopra@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vc@cars24.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "vikram@cars24.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "amagi",
+      "company": "Amagi",
+      "domain": "amagi.com",
+      "candidates": [
+        "baskar@amagi.com",
+        "baskar.subramanian@amagi.com",
+        "baskars@amagi.com",
+        "bsubramanian@amagi.com",
+        "baskar_subramanian@amagi.com",
+        "bs@amagi.com"
+      ],
+      "tried": [
+        {
+          "email": "baskar@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "baskar.subramanian@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "baskars@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "bsubramanian@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "baskar_subramanian@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "bs@amagi.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "baskar@amagi.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "zenoti",
+      "company": "Zenoti",
+      "domain": "zenoti.com",
+      "candidates": [
+        "sudheer@zenoti.com",
+        "sudheer.koneru@zenoti.com",
+        "sudheerk@zenoti.com",
+        "skoneru@zenoti.com",
+        "sudheer_koneru@zenoti.com",
+        "sk@zenoti.com"
+      ],
+      "tried": [
+        {
+          "email": "sudheer@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sudheer.koneru@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sudheerk@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "skoneru@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sudheer_koneru@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sk@zenoti.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sudheer@zenoti.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "innovaccer",
+      "company": "Innovaccer",
+      "domain": "innovaccer.com",
+      "candidates": [
+        "abhinav@innovaccer.com",
+        "abhinav.shashank@innovaccer.com",
+        "abhinavs@innovaccer.com",
+        "ashashank@innovaccer.com",
+        "abhinav_shashank@innovaccer.com",
+        "as@innovaccer.com"
+      ],
+      "tried": [
+        {
+          "email": "abhinav@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinav.shashank@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinavs@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ashashank@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "abhinav_shashank@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "as@innovaccer.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "abhinav@innovaccer.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "mindtickle",
+      "company": "Mindtickle",
+      "domain": "mindtickle.com",
+      "candidates": [
+        "krishna@mindtickle.com",
+        "krishna.depura@mindtickle.com",
+        "krishnad@mindtickle.com",
+        "kdepura@mindtickle.com",
+        "krishna_depura@mindtickle.com",
+        "kd@mindtickle.com"
+      ],
+      "tried": [
+        {
+          "email": "krishna@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krishna.depura@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krishnad@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kdepura@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "krishna_depura@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "kd@mindtickle.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "krishna@mindtickle.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "druva",
+      "company": "Druva",
+      "domain": "druva.com",
+      "candidates": [
+        "jaspreet@druva.com",
+        "jaspreet.singh@druva.com",
+        "jaspreets@druva.com",
+        "jsingh@druva.com",
+        "jaspreet_singh@druva.com",
+        "js@druva.com"
+      ],
+      "tried": [
+        {
+          "email": "jaspreet@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaspreet.singh@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaspreets@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jsingh@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "jaspreet_singh@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "js@druva.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "jaspreet@druva.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "icertis",
+      "company": "Icertis",
+      "domain": "icertis.com",
+      "candidates": [
+        "monish@icertis.com",
+        "monish.darda@icertis.com",
+        "monishd@icertis.com",
+        "mdarda@icertis.com",
+        "monish_darda@icertis.com",
+        "md@icertis.com"
+      ],
+      "tried": [
+        {
+          "email": "monish@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "monish.darda@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "monishd@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "mdarda@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "monish_darda@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "md@icertis.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "monish@icertis.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "licious",
+      "company": "Licious",
+      "domain": "licious.in",
+      "candidates": [
+        "vivek@licious.in",
+        "vivek.gupta@licious.in",
+        "vivekg@licious.in",
+        "vgupta@licious.in",
+        "vivek_gupta@licious.in",
+        "vg@licious.in"
+      ],
+      "tried": [
+        {
+          "email": "vivek@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivek.gupta@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivekg@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vgupta@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vivek_gupta@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "vg@licious.in",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "vivek@licious.in",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "polygon",
+      "company": "Polygon",
+      "domain": "polygon.technology",
+      "candidates": [
+        "sandeep@polygon.technology",
+        "sandeep.nailwal@polygon.technology",
+        "sandeepn@polygon.technology",
+        "snailwal@polygon.technology",
+        "sandeep_nailwal@polygon.technology",
+        "sn@polygon.technology"
+      ],
+      "tried": [
+        {
+          "email": "sandeep@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sandeep.nailwal@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sandeepn@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "snailwal@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sandeep_nailwal@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sn@polygon.technology",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sandeep@polygon.technology",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "coindcx",
+      "company": "CoinDCX",
+      "domain": "coindcx.com",
+      "candidates": [
+        "sumit@coindcx.com",
+        "sumit.gupta@coindcx.com",
+        "sumitg@coindcx.com",
+        "sgupta@coindcx.com",
+        "sumit_gupta@coindcx.com",
+        "sg@coindcx.com"
+      ],
+      "tried": [
+        {
+          "email": "sumit@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sumit.gupta@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sumitg@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sgupta@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sumit_gupta@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "sg@coindcx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "sumit@coindcx.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "wazirx",
+      "company": "WazirX",
+      "domain": "wazirx.com",
+      "candidates": [
+        "nischal@wazirx.com",
+        "nischal.shetty@wazirx.com",
+        "nischals@wazirx.com",
+        "nshetty@wazirx.com",
+        "nischal_shetty@wazirx.com",
+        "ns@wazirx.com"
+      ],
+      "tried": [
+        {
+          "email": "nischal@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nischal.shetty@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nischals@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nshetty@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "nischal_shetty@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ns@wazirx.com",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "nischal@wazirx.com",
+      "status": "guessed_unverified"
+    },
+    {
+      "id": "coinswitch",
+      "company": "CoinSwitch",
+      "domain": "coinswitch.co",
+      "candidates": [
+        "ashish@coinswitch.co",
+        "ashish.singhal@coinswitch.co",
+        "ashishs@coinswitch.co",
+        "asinghal@coinswitch.co",
+        "ashish_singhal@coinswitch.co",
+        "as@coinswitch.co"
+      ],
+      "tried": [
+        {
+          "email": "ashish@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ashish.singhal@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ashishs@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "asinghal@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "ashish_singhal@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        },
+        {
+          "email": "as@coinswitch.co",
+          "status": "guessed_unverified",
+          "reason": "MX ok; mailbox not verified"
+        }
+      ],
+      "chosen": "ashish@coinswitch.co",
+      "status": "guessed_unverified"
+    }
+  ],
+  "counts": {
+    "guessed_unverified": 72,
+    "invalid": 1
+  },
+  "no_mx_domains": [
+    "dehaat.in"
+  ]
+}
