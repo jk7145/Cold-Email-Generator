@@ -3,7 +3,7 @@ services:
     name: proofr
     runtime: node
     plan: free
-    buildCommand: npm install && npm run embed && npm run build
+    buildCommand: npm install --ignore-scripts && npm run embed && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV

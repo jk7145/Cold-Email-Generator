@@ -3,8 +3,13 @@ import fs from "fs";
 import path from "path";
 import type { StartupRecord } from "./types";
 
+// In production on Render (no persistent disk), use /tmp for the DB so it
+// at least works within a session. Data resets on redeploy — documented in README.
+const IS_PROD = process.env.NODE_ENV === "production";
 const DATA_DIR = path.join(process.cwd(), "data");
-const DB_PATH = path.join(DATA_DIR, "proofr.db");
+const DB_PATH = IS_PROD
+  ? path.join("/tmp", "proofr.db")
+  : path.join(DATA_DIR, "proofr.db");
 
 export type DB = Database.Database;
 
@@ -12,7 +17,9 @@ let db: Database.Database | null = null;
 
 export function getDb(): Database.Database {
   if (db) return db;
-  fs.mkdirSync(DATA_DIR, { recursive: true });
+  // Ensure /tmp exists (it always does on Linux, but just in case)
+  const dbDir = path.dirname(DB_PATH);
+  fs.mkdirSync(dbDir, { recursive: true });
   db = new Database(DB_PATH);
   db.pragma("journal_mode = WAL");
   migrate(db);
