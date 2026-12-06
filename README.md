@@ -33,14 +33,16 @@ Five-step flow:
 ```bash
 git clone <repo-url>
 cd proofr
-npm install
+npm install --ignore-scripts
+# (--ignore-scripts uses pre-built binaries for better-sqlite3,
+#  avoiding a native build; works on macOS, Linux and Windows)
 cp .env.example .env
 # Edit .env with your SMTP credentials and TEST_RECIPIENT (see Env vars below)
 npm run dev
 # Open http://localhost:3000
 ```
 
-One command after setup: `npm install && npm run dev`.
+One command after setup: `npm install --ignore-scripts && npm run dev`.
 
 ### Env vars
 

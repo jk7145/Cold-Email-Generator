@@ -37,6 +37,8 @@ yarn-error.log*
 # local database and uploads
 data/proofr.db
 data/proofr.db-journal
+data/proofr.db-shm
+data/proofr.db-wal
 uploads/
 
 # transformers model cache
