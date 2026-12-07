@@ -4,7 +4,7 @@ A cold-emailing tool for Indian startup internships. Upload your CV, rank real f
 
 Built as a submission for the Proofr "Founding Full-Stack Tech Intern" assignment.
 
-**Live URL:** TODO — add after Render deployment (see Hosting section below).
+**Live URL:** [LINK)](https://cold-email-generator-aelo.onrender.com/background).
 
 ---
 
